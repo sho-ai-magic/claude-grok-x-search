@@ -1,5 +1,7 @@
 # claude-grok-x-search
 
+![Claude Code から Grok Build を橋にして X を検索するイメージ図](docs/images/thumbnail.png)
+
 > English version: [README.md](README.md)
 
 **Claude Code に X（旧Twitter）検索を追加する、読み取り専用のスキル**です。

@@ -1,5 +1,7 @@
 # claude-grok-x-search
 
+![Illustration: Claude Code reaching X through a bridge labeled Grok Build](docs/images/thumbnail.png)
+
 > 日本語版: [README.ja.md](README.ja.md)
 
 A **read-only skill that adds X (formerly Twitter) search to Claude Code**.
